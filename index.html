@@ -79,13 +79,13 @@ nav ul a:hover{color:var(--paper)}
 .credit{grid-column:1/-1;color:var(--mist);font-size:11px;margin-top:-4px}
 
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid var(--line)}
 .stat{padding:28px 20px;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0}
 .stat .n{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;font-variant-numeric:tabular-nums}
 .stat .n sup{color:var(--seal);font-size:24px}
 .stat p{margin:8px 0 0;color:var(--mist);font-size:15px}
-@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:640px){.stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}}
 
 /* sections */
 section{padding:96px 0}
@@ -135,25 +135,12 @@ section{padding:96px 0}
 .lesson ul{margin:0;padding-left:18px;font-size:15px;color:var(--paper)}
 @media (max-width:960px){.lessons{grid-template-columns:repeat(2,1fr)}.lesson:nth-child(2){border-right:0}.lesson:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media (max-width:560px){.lessons{grid-template-columns:1fr}.lesson{border-right:0;border-bottom:1px solid var(--line)}}
-.note{margin-top:28px;color:var(--mist);font-size:15px}
+.note{margin:28px 0 0;color:var(--mist);font-size:15px}
 
 /* dj */
-.dj{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.dj{max-width:680px}
 .dj p{margin:0 0 18px;max-width:58ch}
-.setlist{border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.setlist .row{display:grid;grid-template-columns:70px 1fr auto;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line);align-items:center}
-.setlist .row:last-child{border-bottom:0}
-.setlist .row .t{font-family:var(--mono);color:var(--mist);font-size:13px}
-.setlist .row .bpm{font-family:var(--mono);font-size:13px;color:var(--brass);font-variant-numeric:tabular-nums}
-.setlist .head{background:var(--night);color:var(--mist)}
-@media (max-width:860px){.dj{grid-template-columns:1fr}}
 
-/* road */
-.road{background:var(--night);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.road-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.road canvas{width:100%;height:320px;display:block}
-.road p{max-width:56ch;margin:0 0 18px}
-@media (max-width:860px){.road-grid{grid-template-columns:1fr}}
 
 /* booking */
 .book{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
@@ -214,7 +201,6 @@ footer .fine{color:var(--mist);font-size:14px}
       <li><a href="#styles">Styles</a></li>
       <li><a href="#lessons">Lessons</a></li>
       <li><a href="#dj">DJ</a></li>
-      <li><a href="#road">On the road</a></li>
       <li><a href="#sway">Find events</a></li>
       <li><a href="https://r0n1n9.github.io/roninsec/" id="roninsec-nav">RoninSec</a></li>
     </ul>
@@ -244,10 +230,9 @@ footer .fine{color:var(--mist);font-size:14px}
 
 <div class="wrap">
   <div class="stats">
-    <div class="stat"><div class="n">200<sup>+</sup></div><p>dance venues danced in</p></div>
-    <div class="stat"><div class="n">US<sup>+</sup></div><p>coast to coast, plus international floors</p></div>
+    <div class="stat"><div class="n">200<sup>+</sup></div><p>venues danced in, US and abroad</p></div>
     <div class="stat"><div class="n">3</div><p>core styles: Bachata, Kizomba &amp; Fusion</p></div>
-    <div class="stat"><div class="n">1:1</div><p>private, couples and group lessons</p></div>
+    <div class="stat"><div class="n">Switch</div><p>leads and follows</p></div>
   </div>
 </div>
 
@@ -258,7 +243,7 @@ footer .fine{color:var(--mist);font-size:14px}
       <div>
         <p>I'm a social dancer and DJ, and I live on the road. I've danced at more than 200 venues across the US and abroad.</p>
         <p>My main styles are Bachata, Kizomba and Fusion. Bachazomba and Kizchata are my names for the blend of Bachata and Kizomba that I'm developing. I also dance some Salsa and Zouk.</p>
-        <p>I'm an avid switch dancer, at home in both the lead and the follow role. Dancing both sides shapes how I teach: I can explain what each role feels from the inside.</p>
+        <p>I'm an avid switch dancer, at home in both the lead and the follow role, so I teach both from experience.</p>
         <p>Since I'm always traveling, I teach wherever I am: private and couples lessons, workshops for local scenes, and a class before the social when I'm DJing the night.</p>
         <figure class="about-photo"><img src="images/dancing-hero.jpg" width="1024" height="769" loading="lazy" alt="RoninRhythm dancing close-embrace with a partner on a social dance floor"></figure>
       </div>
@@ -285,7 +270,7 @@ footer .fine{color:var(--mist);font-size:14px}
 <section id="styles" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><span class="mono">02 / Styles</span><h2>What I dance</h2>
-      <p>Three distinct partner dances are my home: Bachata, Kizomba and Fusion. I dance all of them as a switch, leading and following. I also have working experience in Salsa and Zouk.</p></div>
+      <p>My core styles are Bachata, Kizomba and Fusion, all as a switch. I also dance some Salsa and Zouk.</p></div>
     <div class="styles three">
       <article class="style">
         <span class="tag">Core</span>
@@ -296,20 +281,20 @@ footer .fine{color:var(--mist);font-size:14px}
       <article class="style">
         <span class="tag">Core</span>
         <h3>Kizomba</h3>
-        <p>Kizomba fusion, blending traditional Kizomba and Urban Kiz: walking, saidas and pauses, with leads and follows carried through the embrace.</p>
+        <p>Kizomba fusion, blending traditional Kizomba and Urban Kiz: walking, saidas and pauses.</p>
         <div class="meta"><span>Blend <b>traditional + Urban Kiz</b></span></div>
       </article>
       <article class="style">
         <span class="tag">Core</span>
         <h3>Fusion</h3>
-        <p>Fusion partner dance in general, including the blues fusion community: mixing styles in open and closed holds, and dancing to whatever the music asks for.</p>
+        <p>Fusion partner dance in general, including the blues fusion community. Mixing styles in open and closed hold.</p>
         <div class="meta"><span>Scene <b>blues fusion</b></span><span>Hold <b>open ↔ close</b></span></div>
       </article>
       <article class="style primary blend">
         <span class="tag">My blend · in the making</span>
         <h3>Bachazomba &amp; Kizchata</h3>
-        <p>This is the thing I'm building. It's my own blend of Bachata and Kizomba. Bachazomba carries Kizomba's embrace, weight transfer and walking flow onto Bachata music. Kizchata brings Bachata's footwork, accents and tap inside Kizomba's slow pulse. Come try it in a class, or bring it to your scene as a workshop.</p>
-        <div class="meta"><span>Bachata <b>+</b> Kizomba</span><span>Status <b>growing</b></span></div>
+        <p>My own blend of Bachata and Kizomba, still in development. Bachazomba carries Kizomba's embrace, weight transfer and walking flow onto Bachata music. Kizchata brings Bachata's footwork, accents and tap inside Kizomba's slow pulse. Available as a class or workshop.</p>
+        <div class="meta"><span>Bachata <b>+</b> Kizomba</span></div>
       </article>
       <div class="also">
         <span class="mono">Also dance</span>
@@ -325,64 +310,42 @@ footer .fine{color:var(--mist);font-size:14px}
     <div class="sec-head"><span class="mono">03 / Lessons</span><h2>Learn with me while I'm in town</h2>
       <p>I teach wherever I land. Tell me your city and dates, and I'll let you know when I'll be there or nearby.</p></div>
     <div class="lessons">
-      <div class="lesson"><span class="mono">Private</span><h3>One-on-one</h3><p>Focused work on your dancing at your pace.</p><ul><li>All levels, lead, follow or switch</li><li>Technique and connection fixes</li><li>Prep for festivals and socials</li></ul></div>
-      <div class="lesson"><span class="mono">Couples</span><h3>Two of you</h3><p>For partners, friends, or a first-dance song.</p><ul><li>Lead/follow clarity</li><li>Choreo or social-ready</li><li>Wedding first dance</li></ul></div>
+      <div class="lesson"><span class="mono">Private</span><h3>One-on-one</h3><p>Any level, any of my styles.</p><ul><li>All levels, lead, follow or switch</li><li>Technique and connection fixes</li><li>Prep for festivals and socials</li></ul></div>
+      <div class="lesson"><span class="mono">Couples</span><h3>Two people</h3><p>For partners, friends, or a first-dance song.</p><ul><li>Lead/follow clarity</li><li>Choreo or social-ready</li><li>Wedding first dance</li></ul></div>
       <div class="lesson"><span class="mono">Group</span><h3>Workshops</h3><p>For studios, socials and dance communities.</p><ul><li>Bachata, Kizomba &amp; Fusion</li><li>Bachazomba / Kizchata intensives</li><li>Musicality sessions</li><li>Pre-social classes</li></ul></div>
-      <div class="lesson"><span class="mono">Events</span><h3>Teach + DJ</h3><p>A class before the social, then I play the night.</p><ul><li>One booking, full evening</li><li>Bachata / Kiz / fusion sets</li><li>Festivals and pop-ups</li></ul></div>
+      <div class="lesson"><span class="mono">Events</span><h3>Teach + DJ</h3><p>A class before the social, then I play the night.</p><ul><li>Bachata / Kiz / fusion sets</li><li>Festivals and pop-ups</li></ul></div>
     </div>
     <p class="note">Rates depend on format, group size and travel. Ask and I'll send a quote.</p>
+    <p class="note">Run a studio, festival or social? I'm available as a guest instructor or DJ when I'm passing through. <a class="inline" href="#book">Get in touch</a>.</p>
   </div>
 </section>
 
 <section id="dj" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><span class="mono">04 / DJ</span><h2>Behind the decks</h2><p>DJ sets and music production for partner-dance floors.</p></div>
+    <div class="sec-head"><span class="mono">04 / DJ</span><h2>DJ sets</h2><p>DJ sets and music production for partner-dance floors.</p></div>
     <div class="dj">
       <div>
-        <p>After 200+ floors, I know what a room needs and when it needs it. I DJ sets built for partner dancers: tracks you can hear the count in, transitions that don't strand anyone mid-pattern, and an energy curve that keeps people dancing past midnight.</p>
-        <p>I play Bachata (traditional, modern and sensual), Kizomba, Urban Kiz, Tarraxinha, and fusion crossovers, plus Salsa and Zouk tandas for mixed rooms.</p>
+        <p>I DJ sets built for partner dancers: tracks you can hear the count in, and transitions that don't strand anyone mid-pattern.</p>
+        <p>I play Bachata (traditional, modern and sensual), Kizomba, Urban Kiz and fusion, plus Salsa and Zouk for mixed rooms.</p>
         <a class="cta" href="#book" style="display:inline-block;margin-top:8px">Book a DJ set</a>
-      </div>
-      <div class="setlist" aria-label="Example social set flow">
-        <div class="row head mono"><span>Time</span><span>Example set flow</span><span>Tempo</span></div>
-        <div class="row"><span class="t">21:00</span><span>Warm-up: classic Bachata</span><span class="bpm">mid</span></div>
-        <div class="row"><span class="t">21:45</span><span>Modern &amp; sensual Bachata</span><span class="bpm">mid → up</span></div>
-        <div class="row"><span class="t">22:30</span><span>Bachazomba crossover block</span><span class="bpm">down</span></div>
-        <div class="row"><span class="t">23:15</span><span>Kizomba &amp; Urban Kiz</span><span class="bpm">slow</span></div>
-        <div class="row"><span class="t">00:00</span><span>Peak: mixed fusion</span><span class="bpm">up</span></div>
-        <div class="row"><span class="t">00:45</span><span>Last dances</span><span class="bpm">slow</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="road" id="road">
-  <div class="wrap road-grid">
-    <div>
-      <div class="sec-head" style="grid-template-columns:1fr;margin-bottom:24px"><span class="mono">05 / On the road</span><h2>200+ floors and counting</h2></div>
-      <p>No home studio. My classroom moves with me. I've danced across the US and internationally, and every scene left something in my dancing.</p>
-      <p>If you run a studio, festival or social and want a guest instructor or DJ when I'm passing through, get in touch.</p>
-      <a class="ghost" href="#book" style="display:inline-block;margin-top:8px">Bring me to your scene</a>
-    </div>
-    <canvas id="route" aria-label="Illustration of a winding travel route connecting many venues"></canvas>
-  </div>
-</section>
 
 <section id="sway" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><span class="mono">06 / Find events</span><h2>Find your next social</h2></div>
+    <div class="sec-head"><span class="mono">05 / Find events</span><h2>Find your next social</h2></div>
     <div class="sway">
       <div>
-        <p>Finding a good night out in a new city is half the work of dancing on the road. So I'm building <strong>Sway</strong>, a tool that helps dancers find Bachata, Kizomba, Salsa, Zouk and fusion events wherever they are.</p>
-        <p>It's the same thing I do before every stop on the road, turned into something anyone can use.</p>
+        <p>I'm building <strong>Sway</strong>, a tool that helps dancers find Bachata, Kizomba, Salsa, Zouk and fusion events wherever they are.</p>
         <a class="cta" id="sway-cta" href="#sway" style="display:inline-block;margin-top:8px">Open Sway</a>
       </div>
       <div class="sway-card">
         <div class="top"><span class="name">S<em>way</em></span><span class="badge" id="sway-badge">In development</span></div>
         <ul>
           <li><span>Find socials, classes and festivals near you</span></li>
-          <li><span>Filter by style: Bachata, Kizomba, fusion and more</span></li>
-          <li><span>Plan dance nights around a trip</span></li>
         </ul>
       </div>
     </div>
@@ -391,13 +354,13 @@ footer .fine{color:var(--mist);font-size:14px}
 
 <section id="book">
   <div class="wrap">
-    <div class="sec-head"><span class="mono">07 / Book</span><h2>Let's dance</h2>
+    <div class="sec-head"><span class="mono">06 / Book</span><h2>Let's dance</h2>
       <p>Tell me what you're after and where, and I'll reply by email.</p></div>
     <div class="book">
       <div class="contact">
         <div class="item"><span class="mono">Email</span><span id="email-text"></span></div>
         <div class="item"><span class="mono">Instagram</span><a id="ig-link" href="#"></a></div>
-        <div class="item"><span class="mono">Based</span><span>Nowhere, everywhere. Currently on the road.</span></div>
+        <div class="item"><span class="mono">Based</span><span>On the road full time, US and abroad.</span></div>
       </div>
       <form id="book-form" novalidate>
         <div class="field"><label for="f-name">Your name</label><input id="f-name" required autocomplete="name"></div>
@@ -519,39 +482,6 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   reduce ? draw(1800) : requestAnimationFrame(draw);
 })();
 
-/* ---- Road: a winding route through many venues ---- */
-(function(){
-  const c = document.getElementById("route"), x = c.getContext("2d");
-  function render(){
-    const dpr = devicePixelRatio||1, w = c.clientWidth, h = c.clientHeight;
-    c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0);
-    const css = getComputedStyle(document.documentElement);
-    const SEAL = css.getPropertyValue("--seal").trim(), BRASS = css.getPropertyValue("--brass").trim(), LINE = css.getPropertyValue("--line").trim(), PAPER = css.getPropertyValue("--paper").trim();
-    let s = 7; const rnd = () => (s = (s*16807) % 2147483647) / 2147483647;
-    const pts = [];
-    for(let i=0;i<200;i++){
-      const t = i/199;
-      pts.push([ 20 + t*(w-40) + (rnd()-.5)*60, h/2 + Math.sin(t*Math.PI*3.2)*h*0.28 + (rnd()-.5)*70 ]);
-    }
-    x.strokeStyle = LINE; x.lineWidth = 1; x.setLineDash([3,5]);
-    x.beginPath(); pts.forEach((p,i)=> i ? x.lineTo(p[0],p[1]) : x.moveTo(p[0],p[1])); x.stroke();
-    x.setLineDash([]);
-    pts.forEach((p,i)=>{
-      x.fillStyle = i%17===0 ? BRASS : PAPER;
-      x.globalAlpha = i%17===0 ? 1 : .55;
-      x.beginPath(); x.arc(p[0],p[1], i%17===0 ? 3.5 : 1.8, 0, Math.PI*2); x.fill();
-    });
-    x.globalAlpha = 1;
-    const last = pts[pts.length-1];
-    x.fillStyle = SEAL; x.beginPath(); x.arc(last[0],last[1],6,0,Math.PI*2); x.fill();
-    x.font = "500 12px 'DM Mono', monospace"; x.fillStyle = SEAL; x.textAlign = "right";
-    x.fillText("NEXT FLOOR →", last[0]-10, last[1]-12);
-    x.fillStyle = BRASS; x.textAlign = "left";
-    x.fillText("200+ VENUES", pts[0][0], 16);
-  }
-  render(); addEventListener("resize", render);
-  document.fonts && document.fonts.ready.then(render);
-})();
 
 /* ---- Booking form ---- */
 const form = document.getElementById("book-form");
