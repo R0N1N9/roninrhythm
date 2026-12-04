@@ -6,7 +6,7 @@
 
 Dance instruction, DJ sets and music production from a nomadic partner dancer: Bachata, Kizomba and Fusion, plus Bachazomba and Kizchata, my own blend of the two. Some Salsa and Zouk too.
 
-A [RoninSec](https://r0n1n9.github.io/roninsec/) brand. Live at https://r0n1n9.github.io/roninrhythm/
+A [RoninSec](https://roninsec.org/) brand. Live at https://r0n1n9.github.io/roninrhythm/
 
 ![RoninRhythm landing page hero](docs/screenshots/hero.png)
 
