@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RoninRhythm at NY SBKZ Congress</title>
+<meta name="description" content="Met me at the New York SBKZ Congress? Get your photos, find tonight's dances on Sway, and list yourself free if you teach, DJ or organise.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12101f;
+  --night:#1d1932;
+  --line:#2f2a4a;
+  --paper:#efe8dc;
+  --mist:#9c95b5;
+  --seal:#e0482f;
+  --brass:#cfae68;
+  --display:"Syne","Arial Black",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);font-size:17px;line-height:1.55}
+a{color:var(--paper)}
+a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+h1,h2{font-family:var(--display);margin:0;line-height:1.02;text-wrap:balance}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--display);font-weight:800;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.seal{width:22px;height:22px;background:var(--seal);border-radius:3px;display:grid;place-items:center;font-size:12px;color:var(--ink);font-weight:800;transform:rotate(-4deg)}
+.by{font-family:var(--mono);font-size:13px;color:var(--brass);text-decoration:none;border-bottom:1px solid currentColor;white-space:nowrap}
+.rs{font-weight:inherit;color:var(--paper)}
+.rs .sec{color:var(--seal)}
+header{padding:40px 0 8px}
+header .mono{color:var(--brass);margin:0 0 14px}
+header h1{font-size:clamp(44px,13vw,72px);font-weight:800;letter-spacing:-.02em}
+header h1 em{font-style:normal;color:var(--seal)}
+header p{color:var(--mist);margin:16px 0 0;font-size:18px}
+.cards{display:grid;gap:14px;padding:28px 0 40px}
+.card{background:var(--night);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card .mono{color:var(--brass);margin:0 0 8px}
+.card h2{font-size:26px;font-weight:700}
+.card p{margin:10px 0 0;color:var(--mist)}
+.card p b{color:var(--paper);font-weight:500}
+.btn{display:inline-block;margin-top:16px;background:var(--brass);color:var(--ink);font:600 16px var(--body);padding:12px 20px;border-radius:999px;text-decoration:none;margin-right:8px}
+.btn.ghost{background:none;color:var(--paper);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.08)}
+.hidden{display:none}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mist);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:baseline}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="seal">浪</span>RoninRhythm</a>
+    <a class="by" href="https://roninsec.org/">by <b class="rs">Ronin<span class="sec">Sec</span></b> <span aria-hidden="true">↗</span></a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header>
+    <p class="mono">New York SBKZ Congress · 29 Jan to 1 Feb 2027</p>
+    <h1>We danced<em>.</em></h1>
+    <p>Thanks for the dance. Here are your photos, every social in town tonight, and how to find me again.</p>
+  </header>
+
+  <div class="cards">
+    <section class="card" aria-labelledby="h-photos">
+      <p class="mono">01 · Your photos</p>
+      <h2 id="h-photos">Get your photos</h2>
+      <p id="photos-ready" class="hidden">The congress photos are up. Find yours and save them, they're free to post. Tag <b class="ig-handle"></b> if you share.</p>
+      <p id="photos-wait">Photos from the weekend go up by <b>Tuesday 3 February</b>. Follow <b class="ig-handle"></b> to see them first, or send me your name and roughly when we took them and I'll send yours straight to you.</p>
+      <a class="btn" id="photos-btn" href="#">Send me my photos</a>
+      <a class="btn ghost ig-link" href="#">Follow on Instagram</a>
+    </section>
+
+    <section class="card" aria-labelledby="h-sway">
+      <p class="mono">02 · Dance tonight</p>
+      <h2 id="h-sway">Every social in NYC, on Sway</h2>
+      <p>Sway is the free app I built for traveling dancers: salsa, bachata, kizomba and zouk socials, classes and festivals near you, wherever you are. No account needed.</p>
+      <a class="btn" id="sway-btn" href="#">Open Sway</a>
+      <p id="sway-wait" class="hidden">Sway opens to everyone this weekend. Check back here on Saturday.</p>
+    </section>
+
+    <section class="card" aria-labelledby="h-join">
+      <p class="mono">03 · Teach, DJ or organise?</p>
+      <h2 id="h-join">Get listed on Sway, free</h2>
+      <p>Dancers visiting your city see your classes, nights and tour dates. It takes two minutes, and you can update your own dates any time.</p>
+      <a class="btn" id="join-btn" href="#">List yourself free</a>
+    </section>
+
+    <section class="card" aria-labelledby="h-live">
+      <p class="mono">04 · Live from the floor</p>
+      <h2 id="h-live">Catch the weekend live</h2>
+      <p>I'm going live on Instagram from the social nights. Follow so you get the notification.</p>
+      <a class="btn ghost ig-link" href="#">Watch on Instagram</a>
+    </section>
+  </div>
+
+  <p style="color:var(--mist);font-size:14px;margin:0 0 32px">Don't want a photo of you online? Email <a id="mail-plain" href="#"></a> and it comes down within a day, no questions asked.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>RoninRhythm · Dance · DJ · Photo</span>
+    <a class="by" href="https://roninsec.org/">by <b class="rs">Ronin<span class="sec">Sec</span></b></a>
+  </div>
+</footer>
+
+<script>
+// Fill these in. Leave one empty and the page shows its "coming soon" wording instead.
+const CONFIG = {
+  email: "roninsec42@proton.me",
+  instagram: "@roninsec",
+  photosUrl: "",  // gallery link for the weekend's photos (Google Photos, Drive, Pixieset...)
+  swayUrl: "",    // Sway's live address
+  joinUrl: "",    // Sway's "Join Sway" form for artists and organisers
+};
+
+const $ = (id) => document.getElementById(id);
+const igUrl = "https://instagram.com/" + CONFIG.instagram.replace("@", "");
+document.querySelectorAll(".ig-handle").forEach((el) => { el.textContent = CONFIG.instagram; });
+document.querySelectorAll(".ig-link").forEach((el) => { el.href = igUrl; el.target = "_blank"; el.rel = "noopener"; });
+$("mail-plain").textContent = CONFIG.email;
+$("mail-plain").href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Please take down my photo");
+
+const photoMail = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("My photos from NY SBKZ Congress") +
+  "&body=" + encodeURIComponent("Hi! We danced at NY SBKZ Congress.\n\nMy name / Instagram: \nRoughly when and where: \n");
+if (CONFIG.photosUrl) {
+  $("photos-ready").classList.remove("hidden");
+  $("photos-wait").classList.add("hidden");
+  $("photos-btn").href = CONFIG.photosUrl;
+  $("photos-btn").textContent = "See the photos ↗";
+} else {
+  $("photos-btn").href = photoMail;
+}
+
+if (CONFIG.swayUrl) {
+  $("sway-btn").href = CONFIG.swayUrl;
+} else {
+  $("sway-btn").classList.add("hidden");
+  $("sway-wait").classList.remove("hidden");
+}
+
+if (CONFIG.joinUrl) {
+  $("join-btn").href = CONFIG.joinUrl;
+} else {
+  // Until the form is live, artists email directly.
+  $("join-btn").href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("List me on Sway") +
+    "&body=" + encodeURIComponent("Name:\nI teach / DJ / organise:\nStyles:\nCity:\nInstagram or website:\n");
+}
+</script>
+</body>
+</html>
